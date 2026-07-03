@@ -71,6 +71,3 @@ Your Tasks:
 - 💾 Save tasks to a file so they persist after closing the app
 - 🔍 Search for tasks
 
-## 📄 License
-
-This project is open-source and available under the MIT License.
