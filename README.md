@@ -4,7 +4,7 @@ A simple command-line To-Do List application built with **Node.js**. It allows u
 
 ## 🚀 Features
 
-- ➕ Add new tasks
+- ➕ Add new tasks 
 - 📋 View all saved tasks
 - 🚪 Exit the application
 - 💻 Simple interactive command-line interface
